@@ -1,12 +1,12 @@
-SMS Spam Detection 📩
+SMS Spam Detection 
 
 A machine learning project for classifying SMS messages as Spam or Ham using Natural Language Processing (NLP) and TF-IDF feature extraction.
 
-📌 Project Overview
+ Project Overview
 
 This project explores how machine learning can identify unwanted SMS messages. It uses text preprocessing, TF-IDF vectorization, and classification models to distinguish spam messages from legitimate messages.
 
-🎯 Objectives
+ Objectives
 
 - Explore and clean the SMS dataset
 - Analyze message characteristics
@@ -15,7 +15,7 @@ This project explores how machine learning can identify unwanted SMS messages. I
 - Evaluate model performance
 - Analyze classification errors
 
-🧠 Models Used
+ Models Used
 
 - Multinomial Naive Bayes
 - Logistic Regression
@@ -23,7 +23,7 @@ This project explores how machine learning can identify unwanted SMS messages. I
 
 The final model was selected using GridSearchCV with Spam F1-score as the optimization metric.
 
-📊 Results
+ Results
 
 Best Model: Tuned Multinomial Naive Bayes
 
@@ -33,7 +33,7 @@ Spam Precision| 95.87%
 Spam Recall| 88.55%
 Spam F1-score| 92.06%
 
-🛠️ Technologies
+ Technologies
 
 - Python
 - Pandas
@@ -44,7 +44,7 @@ Spam F1-score| 92.06%
 - Google Colab
 - Joblib
 
-📂 Project Structure
+ Project Structure
 
 sms-spam-detection/
 │
@@ -52,33 +52,33 @@ sms-spam-detection/
 ├── README.md
 └── sms_spam_classifier.pkl
 
-🚀 How to Run
+ How to Run
 
 1. Download the notebook.
 2. Open it using Google Colab or Jupyter Notebook.
 3. Run the cells in order.
 4. Follow the data loading and model training steps.
 
-📚 Dataset
+ Dataset
 
 SMS Spam Collection Dataset.
 
 The dataset contains SMS messages labeled as spam or ham.
 
-⚠️ Limitations
+ Limitations
 
 - The dataset may not represent all modern SMS spam patterns.
 - Model performance may vary on unseen real-world messages.
 - Further evaluation on independent datasets is needed.
 
-🔮 Future Improvements
+ Future Improvements
 
 - Test additional machine learning algorithms.
 - Explore advanced text representations.
 - Evaluate the model on more diverse datasets.
 - Improve performance on previously misclassified messages.
 
-👩‍💻 Author
+ Author
 
 Zari
 
