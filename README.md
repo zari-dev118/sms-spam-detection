@@ -89,19 +89,12 @@ Computer Science Student
 ---
 
 An educational machine learning project built to explore NLP and text classification.
- ## Installation
- Clone the repository:
- git clone https://github.com/zari-dev118/sms-spam-detection.git
-cd sms-spam-detection
+## Installation
 
+Clone the repository:
 
-Install the required libraries:
+```bash
 pip install -r requirements.txt
-
-## Loading the Trained Model
-The trained model is saved as `sms_spam_classifier.pkl`.
-Load it using Joblib:
 import joblib
 
 model = joblib.load("sms_spam_classifier.pkl")
-The model includes both TF-IDF text vectorization and the trained Multinomial Naive Bayes classifier.
